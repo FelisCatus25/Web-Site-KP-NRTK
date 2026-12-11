@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Изменения — ЦК КП НРТК</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="changes">
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark">ЦК</span><span>ЦК КП НРТК</span></a>
+      <nav>
+        <a href="index.html">Новости</a>
+        <a href="minecraft.html">Minecraft</a>
+        <a class="active" href="changes.html">Изменения</a>
+      </nav>
+      <a class="btn" data-discord href="https://discord.gg/ryhsQyr6" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <span class="eyebrow">Изменения</span>
+    <h1>Что нового на сервере</h1>
+    <p>История обновлений и правок — от свежих к старым.</p>
+  </section>
+
+  <main class="container">
+    <!--
+      ================================================================
+      ИЗМЕНЕНИЯ НА СЕРВЕРЕ. Скопируй блок <article ...> и поменяй текст.
+        data-date="2026-12-12"   — дата
+        data-tag="Добавлено"     — «Добавлено» (зелёная точка), «Изменено» (синяя),
+                                   «Исправлено» (жёлтая), «Удалено» (красная)
+      Порядок блоков не важен — новые сайт ставит сверху сам.
+      ================================================================
+    -->
+    <div class="timeline" data-feed>
+
+      <article class="card" data-date="2026-12-12" data-tag="Добавлено">
+        <h3>Пример: новый спавн</h3>
+        <p>Опиши, что поменялось на сервере.</p>
+      </article>
+
+      <article class="card" data-date="2026-12-10" data-tag="Изменено">
+        <h3>Пример: изменена экономика</h3>
+        <p>Цены в магазине стали более честными.</p>
+      </article>
+
+      <article class="card" data-date="2026-12-09" data-tag="Исправлено">
+        <h3>Пример: исправлен баг</h3>
+        <p>Короткое описание исправления.</p>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>© ЦК КП НРТК · <span data-year></span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

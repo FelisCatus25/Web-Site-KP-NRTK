@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новости — ЦК КП НРТК</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="news">
+
+  <!-- ===== ШАПКА (одинаковая на всех страницах) ===== -->
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark">ЦК</span><span>ЦК КП НРТК</span></a>
+      <nav>
+        <a class="active" href="index.html">Новости</a>
+        <a href="minecraft.html">Minecraft</a>
+        <a href="changes.html">Изменения</a>
+      </nav>
+      <!-- Ссылка на Discord. Онлайн-счётчик берётся именно из неё -->
+      <a class="btn" data-discord href="https://discord.gg/ryhsQyr6" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </header>
+
+  <!-- ===== ЗАГОЛОВОК СТРАНИЦЫ ===== -->
+  <section class="hero container">
+    <!-- Эта плашка появится сама, когда загрузится онлайн из Discord -->
+    <span class="eyebrow" data-discord-badge hidden><span class="live-dot"></span><span data-discord-online>0</span> онлайн в Discord</span>
+    <h1>ЦК КП НРТК</h1>
+    <!-- Слова после «Здесь живут» печатаются по очереди. Меняй их в data-words, разделяя знаком | -->
+    <p>Здесь живут <span class="typed" data-words="новости|ивенты|Minecraft|общение|движ"></span></p>
+    <a class="btn" data-discord href="https://discord.gg/ryhsQyr6" target="_blank" rel="noopener">Присоединиться к серверу</a>
+
+    <!-- Счётчики появятся сами из Discord (если не получится загрузить — просто не покажутся) -->
+    <div class="stats" data-discord-stats hidden>
+      <div class="stat"><b data-discord-members>0</b><span>участников</span></div>
+      <div class="stat"><b data-discord-online>0</b><span>сейчас онлайн</span></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!--
+      ================================================================
+      НОВОСТИ. Чтобы добавить новость — скопируй любой блок <article ...> ... </article>
+      и поменяй в нём текст. Порядок блоков НЕ важен: сайт сам ставит новые сверху.
+
+        data-date="2026-12-12"         — дата (можно с временем: "2026-12-12 18:30")
+        data-tag="Объявление"          — метка над заголовком (любое слово)
+        data-pinned                    — добавь это слово, чтобы закрепить новость сверху
+        <h3>…</h3>                     — заголовок
+        <p>…</p>                       — текст (можно несколько абзацев <p>)
+
+      Чтобы удалить новость — сотри её блок целиком.
+      ================================================================
+    -->
+    <div data-feed data-featured="true">
+
+      
+
+      <article class="card" data-date="2026-12-12" data-tag="Объявление" data-pinned>
+        <h3>Добро пожаловать на сайт ЦК КП НРТК!</h3>
+        <p>Здесь мы публикуем новости сервера, статус Minecraft-сервера и список изменений.</p>
+        <p>Заходите в наш Discord и не пропускайте самое интересное.</p>
+      </article>
+
+         <article class="card" data-date="2026-12-11" data-tag="Сообщество">
+        <h3>Сайт Дискорд Сервера!</h3>
+        <p>Наша команда запустила сайт нашего дискорд сервера, где будет много, чего показываться</p>
+        <p>Сайт для ваших идей сюда: https://feliscatus25.github.io/Zayavka.ibas/</p>
+      </article>
+      
+
+      <!--
+      ================================================================
+                             ПРИМЕР ДЛЯ НОВОСТИ
+      
+      <article class="card" data-date="2026-12-05" data-tag="Сообщество">
+        <h3>Ещё одна новость для примера</h3>
+        <p>Старые новости автоматически уходят вниз ленты.</p>
+      </article>
+      ================================================================
+    -->
+
+      
+
+    </div>
+  </main>
+
+  <footer>© ЦК КП НРТК · <span data-year></span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

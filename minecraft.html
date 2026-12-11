@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft — ЦК КП НРТК</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="minecraft">
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark">ЦК</span><span>ЦК КП НРТК</span></a>
+      <nav>
+        <a href="index.html">Новости</a>
+        <a class="active" href="minecraft.html">Minecraft</a>
+        <a href="changes.html">Изменения</a>
+      </nav>
+      <a class="btn" data-discord href="https://discord.gg/ryhsQyr6" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <span class="eyebrow">Minecraft</span>
+    <h1>Наш сервер</h1>
+    <p>Включён ли сервер, как зайти и что нас ждёт.</p>
+  </section>
+
+  <main class="container">
+
+    <!--
+      ================================================================
+      СТАТУС СЕРВЕРА — МЕНЯЙ ТОЛЬКО ЗНАЧЕНИЯ В КАВЫЧКАХ НИЖЕ
+
+        data-online  = "true"  — сервер включён,  "false" — выключен
+        data-address = адрес сервера (например play.example.com:25565)
+        data-version = версия игры
+        data-note    = заметка под статусом ("" — если не нужна)
+        data-auto    = "true" — сайт сам проверит сервер и покажет число игроков
+                       (работает, если сервер доступен из интернета). Если проверка
+                       не удалась — показывается то, что ты написал в data-online.
+      ================================================================
+    -->
+    <section id="mc" class="status-card"
+      data-online="false"
+      data-address="NRTK-server.aternos.me"
+      data-version="1.21.4"
+      data-auto="false"></section>
+
+    <h2 class="section-title">События</h2>
+
+    <!--
+      ================================================================
+      СОБЫТИЯ (ИВЕНТЫ). Скопируй блок <article ...> и поменяй текст.
+        data-date="2026-12-20 18:00"  — когда пройдёт событие (с временем или без)
+        data-tag="Ивент"              — метка
+      Ближайшие события показываются первыми, прошедшие — внизу.
+      Чтобы удалить событие — сотри блок целиком.
+      ================================================================
+    -->
+    <div data-feed data-sort="events">
+
+<!--
+      ================================================================
+                          ПРИМЕР ДЛЯ СОБЫТИЯ
+     
+     
+      <article class="card" data-date="2026-12-20 18:00" data-tag="Ивент">
+        <h3>Пример события</h3>
+        <p>Опиши, что будет, когда и как участвовать.</p>
+      </article>
+      ================================================================
+    -->
+
+      <article class="card" data-date="2026-12-12 00:21" data-tag="Ивент">
+        <h3>Открылся новый сервер с плагинами</h3>
+        <p>Начало ивента 12.12.26!</p>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>© ЦК КП НРТК · <span data-year></span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
